@@ -1,0 +1,6 @@
+# Node modules
+node_modules
+
+# The actual user data (keep it stored elsewhere ig)
+data/uploads/*
+data/pfps/*
